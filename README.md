@@ -30,6 +30,6 @@ O conteúdo é atualizado com base nas normas oficiais publicadas. Ao abrir o jo
 
 ## Créditos e licença
 
-A arte, o texto, o código do jogo e o som são originais deste projeto. O motor usa **Phaser 3.90.0**, distribuído sob a licença MIT (Copyright © 2024 Richard Davey, Phaser Studio Inc.). A cópia local está em `vendor/phaser.min.js` e o texto da licença em `vendor/PHASER-LICENSE.txt`. O QR do código de progresso usa **qrcode-generator 2.0.4** (MIT, Copyright © 2009 Kazuhiko Arase), em `vendor/qrcode-generator.js`, com a licença em `vendor/QRCODE-GENERATOR-LICENSE.txt`.
+A arte, o texto, o código do jogo e o som são originais deste projeto. O motor usa **Phaser 3.90.0**, distribuído sob a licença MIT (Copyright © 2024 Richard Davey, Phaser Studio Inc.). A cópia local está em `vendor/phaser.min.js` e o texto da licença em `vendor/PHASER-LICENSE.txt`. O QR do código de progresso usa **qrcode-generator 2.0.4** (MIT, Copyright © 2009 Kazuhiko Arase), em `vendor/qrcode-generator.js`, com a licença em `vendor/QRCODE-GENERATOR-LICENSE.txt`. Os exemplos numéricos do Vale do Simples foram calculados pela **Calculadora de Tributos da Receita Federal** (MIT, Copyright © 2026 Receita Federal do Brasil; Portaria Cotec nº 342/2026), versões 1.7.3 e 1.0.2, em 28/11/2026; o jogo não embute o programa, só os resultados estáticos, e a licença está em `vendor/RECEITA-CALCULADORA-LICENSE.txt`.
 
 As fontes Pixelify Sans e Nunito Sans estão sob a SIL Open Font License 1.1. A lista de origens e licenças está em [`CREDITOS.md`](CREDITOS.md).

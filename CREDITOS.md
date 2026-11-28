@@ -23,6 +23,12 @@ Copyright © 2009 Kazuhiko Arase
 
 A cópia local, sem alterações, está em `vendor/qrcode-generator.js`. O texto da licença está em `vendor/QRCODE-GENERATOR-LICENSE.txt`. Serve só para desenhar o QR do código de progresso, no próprio aparelho. «QR Code» é marca registrada da DENSO WAVE INCORPORATED.
 
+### Calculadora de Tributos da Receita Federal — MIT
+
+Copyright (c) 2026 Receita Federal do Brasil
+
+A Receita Federal publicou em código aberto, com licença MIT, a [Calculadora de Tributos do Regime Regular](https://github.com/ReceitaFederal/calculadora-rtc-regime-regular) (v1.7.3) e a [Calculadora de Tributos do Simples Nacional](https://github.com/ReceitaFederal/calculadora-rtc-simples-nacional) (v1.0.2), pela Portaria Cotec nº 342, de 12/11/2026. Este pacote **não inclui** o programa das calculadoras. Os exemplos numéricos do Vale do Simples foram calculados com essas versões em 28/11/2026 e gravados no conteúdo. O texto da licença está em `vendor/RECEITA-CALCULADORA-LICENSE.txt`.
+
 ### Pixelify Sans — SIL Open Font License 1.1
 
 Copyright 2021 The Pixelify Sans Project Authors
